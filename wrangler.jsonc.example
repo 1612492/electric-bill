@@ -1,0 +1,19 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "electric-bill",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-08-07",
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"TELEGRAM_BOT_TOKEN": "your_telegram_bot_token_here"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "ELECTRIC_BILL_DB",
+			"id": "your_kv_namespace_id_here",
+			"preview_id": "your_preview_kv_namespace_id_here"
+		}
+	]
+}
